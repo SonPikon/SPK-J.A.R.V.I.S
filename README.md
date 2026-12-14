@@ -4,10 +4,17 @@
 
 **Automated battle & farming assistant for *Marvel: Avengers Alliance Online* (Windows)**
 
-[[https://img.shields.io/github/v/release/roan-son/SPK-J.A.R.V.I.S?label=Download&style=for-the-badge&color=6d28d9]](https://github.com/roan-son/SPK-J.A.R.V.I.S/releases/latest)
-[[https://img.shields.io/badge/Platform-Windows%2010%2F11-0078D6?style=for-the-badge&logo=windows]](https://github.com/roan-son/SPK-J.A.R.V.I.S/releases/latest)
-[[https://img.shields.io/badge/UI-PT--BR%20%2F%20EN-10b981?style=for-the-badge]](#português-br)
-
+<p align="center">
+  <a href="https://github.com/SonPikon/SPK-J.A.R.V.I.S/releases/latest">
+    <img src="https://img.shields.io/github/v/release/SonPikon/SPK-J.A.R.V.I.S?label=Download&style=for-the-badge&color=6d28d9" alt="Download Latest Release" />
+  </a>
+  <a href="https://github.com/SonPikon/SPK-J.A.R.V.I.S/releases/latest">
+    <img src="https://img.shields.io/badge/Platform-Windows%2010%2F11-0078D6?style=for-the-badge&logo=windows" alt="Windows 10/11" />
+  </a>
+  <a href="#português-br">
+    <img src="https://img.shields.io/badge/UI-PT--BR%20%2F%20EN-10b981?style=for-the-badge" alt="UI PT-BR / EN" />
+  </a>
+</p>
 [English](#english) · [Português (BR)](#português-br)
 
 </div>
@@ -27,7 +34,7 @@
 - **Bilingual UI & Portable Build:** Full English and Portuguese (PT-BR) interface packaged as a standalone Windows `.exe`—no Python setup required.
 
 ### Download & Quick Start
-1. Download the latest build from [**Releases**](https://github.com/roan-son/SPK-J.A.R.V.I.S/releases/latest).
+1. Download the latest build from [**Releases**](https://github.com/SonPikon/SPK-J.A.R.V.I.S/releases/latest).
 2. Extract the archive into a folder of your choice (avoid protected folders like `C:\Program Files`).
 3. Run `SPK J.A.R.V.I.S.exe`.
    > **Windows SmartScreen notice:** Because this is an independent, unsigned executable, Windows may display *"Windows protected your PC"*. Click **More info → Run anyway** to launch.
@@ -52,11 +59,11 @@ O **SPK J.A.R.V.I.S.** é um bot portátil para Windows desenvolvido para *Marve
 - **Interface Bilíngue e Executável Portátil:** Disponível em Português e Inglês em `.exe` pronto para rodar no Windows, sem precisar instalar Python.
 
 ### Download e Como Usar
-1. Baixe a versão mais recente na aba [**Releases**](https://github.com/roan-son/SPK-J.A.R.V.I.S/releases/latest).
-2. Extraia os arquivos em uma pasta comum (evite pastas protegidas como `C:\Arquivos de Programas`).
-3. Execute o `SPK J.A.R.V.I.S.exe`.
+1. Baixe a versão mais recente na aba [**Releases**](https://github.com/SonPikon/SPK-J.A.R.V.I.S/releases/latest).
+3. Extraia os arquivos em uma pasta comum (evite pastas protegidas como `C:\Arquivos de Programas`).
+4. Execute o `SPK J.A.R.V.I.S.exe`.
    > **Aviso do Windows SmartScreen:** Como é um executável independente sem certificado pago, o Windows pode mostrar *"O Windows protegeu o computador"*. Basta clicar em **Mais informações → Executar assim mesmo**.
-4. Abra o *Marvel: Avengers Alliance Online*, ajuste suas habilidades/equipe na interface e inicie o bot.
+5. Abra o *Marvel: Avengers Alliance Online*, ajuste suas habilidades/equipe na interface e inicie o bot.
 
 ### Requisitos
 - Windows 10 / 11 (64-bit)
