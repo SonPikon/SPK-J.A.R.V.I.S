@@ -1,10 +1,10 @@
 <div align="center">
 
-# SPK J.A.R.V.I.S.
+<h1>SPK J.A.R.V.I.S.</h1>
 
-**Automated battle & farming assistant for *Marvel: Avengers Alliance Online* (Windows)**
+<p><strong>Automated battle & farming assistant for <em>Marvel: Avengers Alliance Online</em> (Windows)</strong></p>
 
-<p align="center">
+<p>
   <a href="https://github.com/SonPikon/SPK-J.A.R.V.I.S/releases/latest">
     <img src="https://img.shields.io/github/v/release/SonPikon/SPK-J.A.R.V.I.S?label=Download&style=for-the-badge&color=6d28d9" alt="Download Latest Release" />
   </a>
@@ -15,7 +15,8 @@
     <img src="https://img.shields.io/badge/UI-PT--BR%20%2F%20EN-10b981?style=for-the-badge" alt="UI PT-BR / EN" />
   </a>
 </p>
-[English](#english) · [Português (BR)](#português-br)
+
+<p><a href="#english">English</a> · <a href="#português-br">Português (BR)</a></p>
 
 </div>
 
@@ -38,11 +39,12 @@
 2. Extract the archive into a folder of your choice (avoid protected folders like `C:\Program Files`).
 3. Run `SPK J.A.R.V.I.S.exe`.
    > **Windows SmartScreen notice:** Because this is an independent, unsigned executable, Windows may display *"Windows protected your PC"*. Click **More info → Run anyway** to launch.
-4. Open *Marvel: Avengers Alliance Online*, configure your team/skills in the interface (or via the companion Team Indexer), and start the bot.
+4. Open *Marvel: Avengers Alliance Online* in **Fullscreen** with the **Modern Menu** enabled, configure your team/skills in the interface (or via the companion Team Indexer), and start the bot.
 
 ### Requirements
 - Windows 10 / 11 (64-bit)
-- Game window visible on screen (standard `1920×1080` layout recommended)
+- **Modern Menu** enabled in the game settings
+- Game running in **Fullscreen** (`1920×1080` recommended)
 
 ---
 
@@ -60,14 +62,15 @@ O **SPK J.A.R.V.I.S.** é um bot portátil para Windows desenvolvido para *Marve
 
 ### Download e Como Usar
 1. Baixe a versão mais recente na aba [**Releases**](https://github.com/SonPikon/SPK-J.A.R.V.I.S/releases/latest).
-3. Extraia os arquivos em uma pasta comum (evite pastas protegidas como `C:\Arquivos de Programas`).
-4. Execute o `SPK J.A.R.V.I.S.exe`.
+2. Extraia os arquivos em uma pasta comum (evite pastas protegidas como `C:\Arquivos de Programas`).
+3. Execute o `SPK J.A.R.V.I.S.exe`.
    > **Aviso do Windows SmartScreen:** Como é um executável independente sem certificado pago, o Windows pode mostrar *"O Windows protegeu o computador"*. Basta clicar em **Mais informações → Executar assim mesmo**.
-5. Abra o *Marvel: Avengers Alliance Online*, ajuste suas habilidades/equipe na interface e inicie o bot.
+4. Abra o *Marvel: Avengers Alliance Online* em **Tela Cheia** com o **Menu Moderno** ativado, ajuste suas habilidades/equipe na interface e inicie o bot.
 
 ### Requisitos
 - Windows 10 / 11 (64-bit)
-- Janela do jogo visível na tela (resolução `1920×1080` recomendada)
+- **Menu Moderno** ativado nas configurações do jogo
+- Jogo em **Tela Cheia** (resolução `1920×1080` recomendada)
 
 ---
 
